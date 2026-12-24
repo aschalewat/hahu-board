@@ -85,8 +85,8 @@ letter of the chart.
 Requires **JDK 17 or newer** and **Maven 3.8+**.
 
 ```bash
-mvn package                 # compiles, runs the tests, builds target/HahuBoard.jar (runnable, all-in-one)
-java -jar target/HahuBoard.jar
+mvn package                 # compiles, runs the tests, builds target/hahu-board-2.0.0.jar (runnable, all-in-one)
+java -jar target/hahu-board-2.0.0.jar
 ```
 
 or run the class `hahuboard.App` from your IDE. The jar is about 11 MB because it
